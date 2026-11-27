@@ -1,5 +1,13 @@
 # Validation record
 
+## BrainKit 0.4.0 motion package
+
+- Project validation passed with ten packages and 29 behavioral case definitions.
+- All eight repository unit tests passed.
+- A standalone motion package was installed into a temporary Claude Code skills directory and matched the source byte-for-byte.
+- The Deep craft bundle is 5,541 whitespace-delimited words including headings, tables and frontmatter. The token range is an estimate across hosts.
+- The AtomCut challenge, model comparison and model behavior cases are ready for playback trials. No comparison scores are recorded.
+
 ## BrainKit 0.2.0 release preparation
 
 - Nine official skill metadata validations passed after adding `brainkit-media`.

@@ -6,7 +6,7 @@
 >
 > A flat sheet tries to hold a small weight. It gives way, transforms itself, and holds the same weight on the second try. Make that change clear in a single watch. Show **HOLD.** and **GIVE.** as your only words. No voiceover or credits.
 >
-> Before building, consider two different visual mechanisms and commit to one. Choose your own palette, typography, material and composition. Make a letter, crease, edge or shadow from the previous beat physically carry a transition. Give the weight a readable contact, a brief material response and a different second landing. Include one deliberately quiet beat. Use up to four designed sound cues. Keep them tactile, varied and easy on the ears. Use existing or locally made sounds. Skip paid generation in the comparison. No pitched ladder, wallpaper track, or SFX on every cut.
+> Before building, consider two different visual mechanisms and commit to one. Choose your own palette, typography, material and composition. Make a letter, crease, edge or shadow from the previous beat physically carry a transition. Give the weight a readable contact, a brief material response and a different second landing. Include one deliberately quiet beat. Use up to four designed sound cues. Keep them tactile, varied and easy on the ears. Use existing sounds from the same asset library for both agents. Skip paid generation in the comparison. No pitched ladder, wallpaper track, or SFX on every cut.
 >
 > Keep the viewer's eye anchored through the hardest handoff. If the camera moves, use one slow, eased move. Let the ending feed the opening. Build editable layers and key poses. Keep type sharp at phone size and textures anchored to their surfaces.
 >

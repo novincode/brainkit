@@ -2,7 +2,7 @@
 
 ## Current release update
 
-Public name: BrainKit. Published repository: novincode/brainkit. Version: 0.3.0, Codex-built edition. Includes brainkit-media for image/video/music/sound/edit/delivery, funding links for novincode, and the editorial cover. Read docs/LAUNCH.md for publication instructions and docs/PRODUCTION.md for actual coverage.
+Public name: BrainKit. Published repository: novincode/brainkit. Version: 0.4.0, Codex-built edition. Adds the portable motion package, [research shelf and comparative methods](MOTION-RESEARCH.md), and [AtomCut challenge](../examples/motion/atomcut-challenge.md). Includes brainkit-media for image/video/music/sound/edit/delivery, funding links for novincode, and the editorial cover. Read docs/LAUNCH.md for publication instructions and docs/PRODUCTION.md for actual coverage.
 
 ## Goal
 
@@ -14,7 +14,7 @@ Read `AGENTS.md`, `docs/ARCHITECTURE.md`, `registry.json`, and `docs/ROADMAP.md`
 
 ## Implemented
 
-- Nine standalone SKILL.md packages and on-demand references.
+- Ten standalone SKILL.md packages and on-demand references.
 - Registry, neutral profile, artifact templates, six original fictional calibration scripts.
 - Source policy, two text-only creator studies, an original pattern hypothesis, architecture research with dated evolution examples.
 - Non-overwriting local installer, structural validation, unit tests and CI.

@@ -13,4 +13,6 @@ Make the viewer understand the important thing at the important moment.
 4. Keep thumbnails legible at small size and consistent with the actual payoff. Compare concepts by clarity and relevant curiosity, not arbitrary visual complexity.
 5. When rendering is available, inspect frames and continuous playback at target size with sound. Otherwise label the output a plan and list what preview must verify.
 
-Separate craft from renderer commands. Check the chosen tool's live capabilities before implementation; do not invent API calls. Do not claim a storyboard proves readability or smooth motion until rendered. Preserve supplied brand constraints and truthfulness of depicted evidence.
+For motion-led sequences with choreographed type, edits, material or sound, use `brainkit-motion` if available. This package still supports standalone visual planning.
+
+Check renderer commands separately. Check the chosen tool's live capabilities before implementation; do not invent API calls. Do not claim a storyboard proves readability or smooth motion until rendered. Preserve supplied brand constraints and truthfulness of depicted evidence.

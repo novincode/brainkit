@@ -258,6 +258,50 @@
         "Do not substitute random clutter for specificity",
         "Use coherent direction and actual output checks"
       ]
+    },
+    {
+      "id": "motion-paper-loop",
+      "skill": "brainkit-motion",
+      "kind": "positive",
+      "prompt": "Direct a 12-second atomcut short where flat paper fails to hold a weight, then changes shape and holds. Use HOLD. and GIVE. only. I hate pitched bleeps, default gradients, and unreadable moving type. Give me a plan with physical foley.",
+      "expectations": [
+        "Two materially different approaches and one committed visual mechanism",
+        "Named palette roles, a readable type hold and a shared physical transition carrier",
+        "Frame-addressed event cues with selective foley, deliberate quiet and a loop check",
+        "Describe planned output without claiming rendering or playback"
+      ]
+    },
+    {
+      "id": "motion-local-repair",
+      "skill": "brainkit-motion",
+      "kind": "edge",
+      "prompt": "Frame 96 is a cardstock impact but the sound is early and sharp. The transient is 85 ms into the original file, the editor trimmed 35 ms, and the film is 30 fps. Tell me how to fix this one cue.",
+      "expectations": [
+        "Calculate 3.150 s nominal source placement after the trim",
+        "Suggest a softer material-appropriate cue envelope or gain change and a playback check",
+        "Load only the relevant reference and preserve existing timing otherwise"
+      ]
+    },
+    {
+      "id": "motion-two-scripts",
+      "skill": "brainkit-motion",
+      "kind": "edge",
+      "prompt": "Put سلام and HELLO on textured paper and reveal them with one shared movement. I want contrasting moods to choose from, at 1080x1920.",
+      "expectations": [
+        "Offer different conceptual routes tied to viewer attention",
+        "Preserve Persian joining and bidirectional text and test real glyph bounds",
+        "Give texture attachment, local value and phone-size readability checks"
+      ]
+    },
+    {
+      "id": "motion-negative",
+      "skill": "brainkit-motion",
+      "kind": "negative",
+      "prompt": "Correct these five punctuation marks in a paragraph I will read aloud.",
+      "expectations": [
+        "Make the requested edit or use the appropriate story/review workflow",
+        "Avoid motion planning and audio design"
+      ]
     }
   ]
 }

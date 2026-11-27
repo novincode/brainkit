@@ -12,7 +12,7 @@ BrainKit directs a production through portable instructions. Actual media genera
 | Image generation/editing | Media | Prompt/reference brief and selected image | Inspect actual output and required fidelity |
 | Voiceover | Voice | Clean/tagged text and audition record | Actual listening, pronunciation, measured duration |
 | Video generation | Media | Shot briefs, pilots, continuity record | Whole-clip inspection |
-| Motion design | Visual + Media | Poses, transitions, rendered sequence | Playback with voice |
+| Motion design | Motion | Choreography, type, color, material, edit and cue score | Playback at delivery size with original sound |
 | Music | Media | Music brief, cue sheet, selected bed | Listen with actual dialogue and check rights |
 | Sound effects and mix | Media | Sync cues, stems, mix | Intelligibility and playback checks |
 | Editing and captions | Media | Rough cut, final cut, captions | Review speech/text timing and narrative continuity |

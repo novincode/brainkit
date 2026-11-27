@@ -10,7 +10,7 @@ Open-source skills for **Claude Code, Codex, and other skill-compatible agents**
 
 Built by [novincode](https://github.com/novincode) with Codex. MIT licensed. No required subscription, bundled model, or API key for the instruction files. Connected generation services may have their own costs.
 
-[Get started](#get-started) · [Skills](#choose-your-skill) · [Production coverage](docs/PRODUCTION.md) · [Examples](examples/calibration/short-scripts.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+[Get started](#get-started) · [Skills](#choose-your-skill) · [Motion lab](docs/MOTION-RESEARCH.md) · [Production coverage](docs/PRODUCTION.md) · [Examples](examples/calibration/short-scripts.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
 
 ## What BrainKit does
 
@@ -47,7 +47,7 @@ Install directly with the ecosystem installer:
 
 ```sh
 npx skills add novincode/brainkit --skill brainkit-story --agent claude-code
-npx skills add novincode/brainkit --skill brainkit-media --agent codex
+npx skills add novincode/brainkit --skill brainkit-motion --agent codex
 ```
 
 For hosts without automatic skill discovery, supply the selected SKILL.md and its requested references as context.
@@ -61,6 +61,12 @@ For hosts without automatic skill discovery, supply the selected SKILL.md and it
 **Produce the media**
 
 > Use brainkit-media. Build the selected story into shot briefs, an image-generation brief, a music cue, and a sound plan. Use connected tools where available. Keep the character consistent and inspect actual outputs.
+
+**Direct a motion piece**
+
+> Use brainkit-motion. Give me two original ways to show paper taking a load. Choose a palette, type, surface and point of view. Time the key poses and sound by frame. Show how I can verify the hardest handoff.
+
+Try the [AtomCut challenge](examples/motion/atomcut-challenge.md) or browse the [reference shelf](skills/brainkit-motion/references/source-shelf.md).
 
 **Find your voice**
 
@@ -81,6 +87,7 @@ Start with [six original calibration scripts](examples/calibration/short-scripts
 | `brainkit-research` | Studying creators and sources | Evidence-linked observations and transfer tests |
 | `brainkit-voice` | Voiceover and expressive TTS | Clean/tagged text and audition record |
 | `brainkit-visual` | Thumbnails, typography, color, motion | Visual system and storyboard |
+| `brainkit-motion` | Animated type, motion design, editable sequences and picture-led sound | Frame-addressed score, look, cues and review |
 | `brainkit-media` | Image/video generation, music, sound, edit and delivery | Asset briefs, connected production, inspection |
 | `brainkit-review` | Revisions and personal taste | Specific edits and scoped preference proposals |
 | `brainkit-measure` | Content experiments and outcomes | Comparison, uncertainty, next test |

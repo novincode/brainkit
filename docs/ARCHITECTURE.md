@@ -63,6 +63,7 @@ Project policy, not a published universal standard:
 - SKILL.md: at most 900 whitespace-separated words; aim for 250–600.
 - One workflow: begin with the entry plus at most two references. Fetch more only for a concrete unanswered question.
 - No automatic bank, transcript, full profile history, or all-skill injection.
+- Motion adds Quick, Studio and Deep modes. Deep loads its entry and seven craft references by request or for comprehensive work. The current 5–10k token target is approximate and excludes host instructions, assets, and renderer docs.
 - Long evidence: keep indexed summaries and source offsets; retrieve the excerpt needed.
 - Track actual host input tokens where available. Word counts are only a rough structural proxy.
 

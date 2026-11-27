@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0 — 2026-11-27
+
+- Add `brainkit-motion` for motion-led films and edits. Covers color and typography, materials and compositing, action and transitions, and frame-addressed sound design.
+- Add 20 original style cards, a linked research shelf, Quick/Studio/Deep reading modes, and a blind AtomCut challenge with repeatable evaluation cases.
+- Point the director to Motion for integrated animated sequences. Visual and Media retain their existing standalone workflows.
+
+### Upgrade
+
+Install `brainkit-motion` alongside your existing skills. The updated director can discover it when available. For an installed copy of Director, Visual, or Media, preserve any local customization before following the repository's reinstall instructions.
+
 ## 0.3.0 — 2026-10-19
 
 - Standardize all nine skill names, package directories, prompts, registry entries, and examples under the `brainkit-` namespace.

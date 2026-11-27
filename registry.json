@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "project_version": "0.3.0",
+  "project_version": "0.4.0",
   "skills": [
     {
       "name": "brainkit-director",
@@ -39,6 +39,14 @@
       "category": "visual",
       "entry": "skills/brainkit-visual/SKILL.md",
       "output": "Storyboards, color, typography, motion plans",
+      "status": "starter",
+      "dependencies": []
+    },
+    {
+      "name": "brainkit-motion",
+      "category": "production",
+      "entry": "skills/brainkit-motion/SKILL.md",
+      "output": "Motion art direction, frame-addressed picture and sound scores, and edit review",
       "status": "starter",
       "dependencies": []
     },

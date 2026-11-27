@@ -1,6 +1,6 @@
 # Music and sound
 
-Separate music, sound design, room tone, dialogue, and final mix. A single “epic soundtrack” instruction cannot direct all five.
+Give music, sound design, room tone, and dialogue their own jobs in the mix. For picture-led cue spotting, source offsets, and a frame-addressed mix plan, use `brainkit-motion` if installed. A single “epic soundtrack” instruction cannot direct all five.
 
 For music: define its emotional job, energy curve, tempo feel, instrumentation, texture, rhythmic density, vocal/instrumental requirement, duration, edit points, loop/stem needs, and ending. Use descriptive musical traits instead of requesting an imitation of a named artist. Space for voice matters more than constant intensity.
 

@@ -1,143 +1,64 @@
 <p align="center">
-  <img src="assets/brainkit-cover.png" alt="BrainKit — AI creator skills. Human taste. Story, image, voice, video, and sound." width="100%">
+  <img src="assets/brainkit-workbench.webp" alt="BrainKit on a handmade paper workbench with a stitched blue folio and three cut-paper animation frames" width="1000">
 </p>
 
-# BrainKit — AI BrainKit
+# BrainKit
 
-**Give your AI a production process. Keep your own taste.**
+BrainKit is a set of open-source creative skills for Codex, Claude Code, and other agents that read the Agent Skills format. Use it to develop a story, direct an animation, plan images and sound, or give a draft a more useful round of feedback. Start with one skill and a project you already care about.
 
-Open-source skills for **Claude Code, Codex, and other skill-compatible agents**. Turn a brief into a story, direct its images and voice, plan motion and sound, review the result, and carry your preferences into the next project.
+[Get started](#get-started) · [Browse the skills](#choose-a-skill) · [Try the same prompt](#try-the-same-prompt) · [Get involved](#get-involved)
 
-Built by [novincode](https://github.com/novincode) with Codex. MIT licensed. No required subscription, bundled model, or API key for the instruction files. Connected generation services may have their own costs.
-
-[Get started](#get-started) · [Skills](#choose-your-skill) · [Motion lab](docs/MOTION-RESEARCH.md) · [Production coverage](docs/PRODUCTION.md) · [Examples](examples/calibration/short-scripts.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
-
-## What BrainKit does
-
-AI can generate a lot of material. Making the right material—and knowing what to cut—takes a process.
-
-BrainKit gives an agent focused workflows for storytelling, visual communication, media generation, and review. A separate taste profile records what you actually like. A source bank keeps observations distinct from guesses. Small skill packages load references as needed.
-
-- **Stories with somewhere to go:** concrete scenes, changing stakes, earned payoffs, speakable words.
-- **A voice that fits:** clean narration, performance direction, pronunciation checks, controlled TTS auditions.
-- **Images and video with a reason:** composition, reference fidelity, shot logic, continuity, output inspection.
-- **Motion, music, and sound that serve the piece:** meaningful movement, cue sheets, space for dialogue, delivery checks.
-- **Consistency without sameness:** reusable taste rules with scope, evidence, and room to change your mind.
-
-Direct language and profanity are welcome when they fit. So are restraint, silence, and warmth. Originality comes from the material and decisions, not a mandatory tone or a list of forbidden words.
+**Current pack** [v0.4.0](CHANGELOG.md) · **License** [MIT](LICENSE)
 
 ## Get started
 
-Python 3.10+ is needed for local tooling. Reading the skill files needs no Python or API connection.
+A skill is a set of instructions your AI assistant reads when it works with you. The files are free to use. Your assistant supplies the model and any tools you connect for images, video, voice, or sound.
+
+If you use the Skills CLI, open a terminal in your project and run the line for your assistant. These examples install one skill.
 
 ```sh
-git clone https://github.com/novincode/brainkit.git
-cd brainkit
+# Codex
+npx skills add novincode/brainkit --skill brainkit-story --agent codex
 
-# One skill for a Claude Code project
-python3 tools/install.py --target /path/to/project/.claude/skills --skill brainkit-story
-
-# The full kit for a Codex project
-python3 tools/install.py --target /path/to/project/.agents/skills --all
-```
-
-Use your client's supported skill directory, then refresh discovery as required. The installer refuses existing destinations. Every package includes its own references and license. See [installation and compatibility](docs/INSTALLATION.md).
-
-Install directly with the ecosystem installer:
-
-```sh
+# Claude Code
 npx skills add novincode/brainkit --skill brainkit-story --agent claude-code
-npx skills add novincode/brainkit --skill brainkit-motion --agent codex
 ```
 
-For hosts without automatic skill discovery, supply the selected SKILL.md and its requested references as context.
+Then ask your assistant to use **brainkit-story** and give it a brief. For a Python-based installer, manual setup, or an existing installation, follow the [installation and upgrade guide](docs/INSTALLATION.md). You can also [read the story skill](skills/brainkit-story/SKILL.md) right here without installing anything.
 
-## Try it on a real brief
+## Choose a skill
 
-**Write a short**
+| I want to… | Skill | What you get |
+| --- | --- | --- |
+| Turn an idea into a short or an essay | [Story](skills/brainkit-story/SKILL.md) | A spoken script with a clear turn and payoff |
+| Develop a look or a storyboard | [Visual](skills/brainkit-visual/SKILL.md) | Shots, composition, type, and color choices |
+| Design movement and sound around it | [Motion](skills/brainkit-motion/SKILL.md) | Timing by frame, movement, sound cues, and checks |
+| Cast and direct a voiceover | [Voice](skills/brainkit-voice/SKILL.md) | Performance notes and a plan for comparing takes |
+| Produce images, sound, or video | [Media](skills/brainkit-media/SKILL.md) | Generation briefs and a review of the outputs the agent can inspect |
+| Revise a draft to fit my taste | [Review](skills/brainkit-review/SKILL.md) | Specific edits and preference rules you can accept or change |
+| Study a creator or example | [Research](skills/brainkit-research/SKILL.md) | Source-linked observations and ideas to test |
+| See what worked after publishing | [Measure](skills/brainkit-measure/SKILL.md) | An experiment plan and a record of what the data supports |
+| Keep a whole production moving | [Director](skills/brainkit-director/SKILL.md) | A brief and handoffs between the skills you need |
+| Extend BrainKit | [Maintain](skills/brainkit-maintain/SKILL.md) | Repository guidance for references, evaluations, and releases |
 
-> Use brainkit-story. Write three 30-second fictional stories about a designer who keeps changing the font instead of publishing. Plain words. One dry, one warm, one blunt. Separate spoken words from direction.
+Want a starting point for motion? The [AtomCut challenge](examples/motion/atomcut-challenge.md) gives you a brief, delivery constraints, and checks you can use on your own edit. The [production guide](docs/PRODUCTION.md) shows how the other skills fit together.
 
-**Produce the media**
+## Try the same prompt
 
-> Use brainkit-media. Build the selected story into shot briefs, an image-generation brief, a music cue, and a sound plan. Use connected tools where available. Keep the character consistent and inspect actual outputs.
+Start with **brainkit-story**. Paste this brief, then run it again with [Creator Skills](https://github.com/novincode/creator-skills) if you want to compare approaches. Use the same model, keep the brief fixed, and read both scripts aloud.
 
-**Direct a motion piece**
+> Write a 20-second video about a designer who keeps adjusting the first frame instead of sharing the work. Open on an action we can show. Give the story one turn. End on an image. Put spoken lines and screen direction on separate lines.
 
-> Use brainkit-motion. Give me two original ways to show paper taking a load. Choose a palette, type, surface and point of view. Time the key poses and sound by frame. Show how I can verify the hardest handoff.
+Which first frame could you actually shoot? Which line would you keep? You can test how well either pack takes feedback by giving each the same one-line note.
 
-Try the [AtomCut challenge](examples/motion/atomcut-challenge.md) or browse the [reference shelf](skills/brainkit-motion/references/source-shelf.md).
+If you want BrainKit to carry your preferences to the next project, copy the [neutral profile](profiles/default.json) to `local/profiles/me.json` and tell your agent which fields to use. Try the [six sample scripts](examples/calibration/short-scripts.md) if you want something concrete to react to first.
 
-**Find your voice**
+## Get involved
 
-> Use brainkit-voice. Freeze this excerpt and design a small ElevenLabs audition. Compare voice and model separately. Keep clean speech separate from provider tags. Don't choose a winner until we've listened.
+- **Show us what happened.** An [issue](https://github.com/novincode/brainkit/issues/new/choose) is a public conversation about a problem or idea. Give us the prompt, the skill you tried, and the part you’d change. A short excerpt is enough.
+- **Send a fix.** A pull request lets us review an edit before it becomes part of BrainKit. Start with a clearer example, a missing reference, or a small improvement to an existing skill. The [contribution guide](CONTRIBUTING.md) walks you through it.
+- **Keep it nearby.** If you’d use BrainKit again, click **Star** at the top of this page. GitHub saves it to your stars so you can find it on your next project.
 
-**Make it sound like you**
+[Browse open issues](https://github.com/novincode/brainkit/issues) · [Sponsor on GitHub](https://github.com/sponsors/novincode) · [Buy me a coffee](https://buymeacoffee.com/novincode)
 
-> Use brainkit-review. Here are the lines I liked and the lines I would never say. Suggest three small preference rules. Test them on a different topic before making them permanent.
-
-Start with [six original calibration scripts](examples/calibration/short-scripts.md). Invented events are labeled; bring your real experiences for personal stories.
-
-## Choose your skill
-
-| Skill | Use it for | Output |
-|---|---|---|
-| `brainkit-director` | A project spanning several crafts | Brief, routing, consistent handoffs |
-| `brainkit-story` | Scripts, hooks, scenes, explainers, essays | Spoken script and meaningful beats |
-| `brainkit-research` | Studying creators and sources | Evidence-linked observations and transfer tests |
-| `brainkit-voice` | Voiceover and expressive TTS | Clean/tagged text and audition record |
-| `brainkit-visual` | Thumbnails, typography, color, motion | Visual system and storyboard |
-| `brainkit-motion` | Animated type, motion design, editable sequences and picture-led sound | Frame-addressed score, look, cues and review |
-| `brainkit-media` | Image/video generation, music, sound, edit and delivery | Asset briefs, connected production, inspection |
-| `brainkit-review` | Revisions and personal taste | Specific edits and scoped preference proposals |
-| `brainkit-measure` | Content experiments and outcomes | Comparison, uncertainty, next test |
-| `brainkit-maintain` | Extending this repository | Small changes, evaluations, contracts |
-
-Install only what you need. The director is optional. A one-line rewrite should not launch a production pipeline.
-
-## Production tools
-
-**Included:** instruction skills, craft references, local installation, source-study templates, production contracts, taste profiles, calibration examples, evaluations, and repository checks.
-
-Connect your preferred tools for image/video generation, speech synthesis, music, editing, rendering, and publication. BrainKit directs those tools through your agent and provides production briefs for each stage.
-
-## Make it yours
-
-Copy [the neutral profile](profiles/default.json) to `local/profiles/me.json`. Pass its path or relevant fields explicitly. Record exact feedback with [the feedback template](templates/feedback.json).
-
-Keep raw transcripts, voice trials, personal stories, credentials, and private profiles in ignored `local/`. They are excluded from installation. Preferences stay explicit and reversible; they do not train model weights.
-
-## Built to extend
-
-BrainKit follows the [Agent Skills format](https://agentskills.io/specification): concise SKILL.md entries with directly linked references. No required server, custom package manager, startup hooks, or hidden paid calls.
-
-| Directory | Purpose |
-|---|---|
-| `skills/` | Standalone installable craft packages |
-| `bank/` | Source-linked studies and reusable hypotheses |
-| `profiles/` | Public neutral profile templates |
-| `templates/` | Brief, script, study, voice, visual, feedback, experiment records |
-| `evals/` | Positive, negative, edge, and adversarial task cases |
-| `tools/` and `tests/` | Installation and structural checks |
-| `docs/` | Architecture, research, production scope, roadmap, handoff |
-
-Read the [architecture](docs/ARCHITECTURE.md), [research](docs/RESEARCH.md), [production map](docs/PRODUCTION.md), and [maintainer handoff](docs/HANDOFF.md). Add depth as a reference before adding another expert persona.
-
-## Development and contributions
-
-```sh
-python3 tools/validate.py
-python3 -m unittest discover -s tests -v
-```
-
-Run the checks before submitting a change. Bring a reproducible failure, a useful example, or a focused improvement. Include the prompt, relevant skills, result, and the change you wanted. See [contributing](CONTRIBUTING.md) and [evaluation](docs/EVALUATION.md).
-
-Study mechanisms; respect sources. The public bank contains original annotations and links, not a collection of copied creator scripts. See [reuse policy](THIRD_PARTY.md).
-
-## Support BrainKit
-
-If BrainKit helps you make something worth sharing, a star helps others find it. Useful feedback and examples help make it better.
-
-[Sponsor novincode on GitHub](https://github.com/sponsors/novincode) · [Buy me a coffee](https://buymeacoffee.com/novincode)
-
-Open source under the [MIT license](LICENSE). No telemetry in the included tooling. External providers and third-party installers follow their own policies.
+BrainKit was built by [novincode](https://github.com/novincode) with Codex. See the [roadmap](docs/ROADMAP.md), [source and reuse policy](THIRD_PARTY.md), and [MIT license](LICENSE).
